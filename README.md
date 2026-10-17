@@ -64,6 +64,3 @@ Compares sales across Standard Class, Second Class, First Class, and Same Day sh
 
 <img width="1920" height="1080" alt="Screenshot (119)" src="https://github.com/user-attachments/assets/0fb62024-7aa9-47ad-a6ab-d1a071a41337" />
 
-**Srija P**
-
-Aspiring Data Analyst | Power BI | SQL | Excel | Python
